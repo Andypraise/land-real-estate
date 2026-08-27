@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f5f1;
+  --foreground: #202a2f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.font-serif {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 14px;
+  color: #30363a;
+  transition: color 0.25s ease;
+}
+
+.nav-link:hover {
+  color: #c5783c;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background: #c5783c;
+  transition: width 0.25s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+::selection {
+  background: #d99052;
+  color: white;
+}
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(32, 42, 47, 0.12);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  color: #202a2f;
+  transition:
+    padding-left 0.25s ease,
+    color 0.25s ease;
+}
+
+.mobile-nav-link span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  color: #c5783c;
+  letter-spacing: 0.15em;
+}
+
+.mobile-nav-link:hover {
+  padding-left: 8px;
+  color: #c5783c;
+}
